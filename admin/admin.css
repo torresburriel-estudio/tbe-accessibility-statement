@@ -1,0 +1,178 @@
+/* TBE Accessibility Statement, dashboard screen. */
+
+.tbe-as .tbe-as-intro {
+	max-width: 48rem;
+	font-size: 14px;
+}
+
+.tbe-as-section {
+	max-width: 48rem;
+	margin: 24px 0;
+	padding: 4px 20px 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+}
+
+.tbe-as-section > h2 {
+	margin: 16px 0 8px;
+	font-size: 1.3em;
+}
+
+.tbe-as-control {
+	margin: 0 0 16px;
+}
+
+.tbe-as-control label,
+.tbe-as fieldset > legend {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.tbe-as-control .description {
+	margin: 0 0 6px;
+}
+
+.tbe-as-control textarea,
+.tbe-as-localized .tbe-as-control input {
+	width: 100%;
+	max-width: 100%;
+}
+
+.tbe-as fieldset {
+	margin: 0 0 16px;
+}
+
+.tbe-as fieldset > legend {
+	padding: 0;
+	font-size: 14px;
+}
+
+.tbe-as-radios p {
+	margin: 6px 0;
+}
+
+.tbe-as-localized .tbe-as-control label {
+	font-weight: 400;
+}
+
+.tbe-as-required {
+	font-weight: 400;
+	color: #50575e;
+}
+
+.tbe-as-has-error input,
+.tbe-as-has-error textarea,
+.tbe-as-has-error select {
+	border: 2px solid #b32d2e;
+}
+
+.tbe-as-error {
+	margin: 0 0 6px;
+	color: #b32d2e;
+}
+
+.tbe-as-error .dashicons {
+	vertical-align: text-bottom;
+}
+
+.tbe-as-error-summary:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.tbe-as-error-summary h2 {
+	margin: 12px 0 6px;
+	font-size: 1.1em;
+}
+
+.tbe-as-error-summary a {
+	color: #b32d2e;
+}
+
+.tbe-as-item {
+	margin: 0 0 16px;
+	padding: 4px 16px 8px;
+	border: 1px solid #c3c4c7;
+	background: #f6f7f7;
+}
+
+.tbe-as fieldset.tbe-as-item > legend {
+	padding: 0 6px;
+}
+
+.tbe-as-item-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 24px;
+}
+
+.tbe-as-item-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.tbe-as .button,
+.tbe-as select,
+.tbe-as input[type="date"] {
+	min-height: 32px;
+}
+
+.tbe-as .tbe-as-item-actions .button {
+	min-height: 32px;
+	min-width: 44px;
+}
+
+.tbe-as .tbe-as-item-actions .button-link-delete {
+	color: #b32d2e;
+	border-color: #b32d2e;
+	background: #fff;
+}
+
+.tbe-as .tbe-as-item-actions .button-link-delete:hover,
+.tbe-as .tbe-as-item-actions .button-link-delete:focus {
+	color: #fff;
+	background: #b32d2e;
+}
+
+.tbe-as-inline-form {
+	display: inline-block;
+	margin: 0 8px 8px 0;
+}
+
+.tbe-as-preview {
+	max-width: 48rem;
+	margin: 24px 0;
+}
+
+.tbe-as-preview > h2 {
+	font-size: 1.1em;
+	color: #50575e;
+}
+
+.tbe-as-preview-body {
+	padding: 8px 24px 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.tbe-as-preview-body h2 {
+	font-size: 1.4em;
+}
+
+.tbe-as-preview-body h3 {
+	font-size: 1.15em;
+}
+
+.tbe-as-preview-body ul {
+	list-style: disc;
+	padding-left: 1.5em;
+}
+
+.tbe-as .tbe-as-criterion {
+	width: 8em;
+}

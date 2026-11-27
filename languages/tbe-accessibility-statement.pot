@@ -1,0 +1,810 @@
+# Copyright (C) 2026 Torresburriel Estudio
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: TBE Accessibility Statement 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/torresburriel-estudio/tbe-accessibility-statement/issues\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T22:40:20+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: tbe-accessibility-statement\n"
+
+#. Plugin Name of the plugin
+#: tbe-accessibility-statement.php
+msgid "TBE Accessibility Statement"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: tbe-accessibility-statement.php
+msgid "https://github.com/torresburriel-estudio/tbe-accessibility-statement"
+msgstr ""
+
+#. Description of the plugin
+#: tbe-accessibility-statement.php
+msgid "Write, publish and keep up to date the accessibility statement of your website, in several languages, following the European model statement."
+msgstr ""
+
+#. Author of the plugin
+#: tbe-accessibility-statement.php
+msgid "Torresburriel Estudio"
+msgstr ""
+
+#. Author URI of the plugin
+#: tbe-accessibility-statement.php
+msgid "https://torresburriel.com/"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:46
+#: includes/class-tbe-as-admin.php:47
+#: includes/class-tbe-as-admin.php:196
+#: includes/class-tbe-as-admin.php:253
+#: includes/class-tbe-as-renderer.php:43
+msgid "Accessibility statement"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:62
+msgid "Edit the statement"
+msgstr ""
+
+#. translators: %d: number of the item in the list.
+#: includes/class-tbe-as-admin.php:84
+#: includes/class-tbe-as-admin.php:513
+#, php-format
+msgid "Item %d"
+msgstr ""
+
+#. translators: 1: number of the item, 2: its new position.
+#: includes/class-tbe-as-admin.php:86
+#, php-format
+msgid "Item %1$d moved to position %2$d."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:87
+msgid "Item removed."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:88
+msgid "Item added."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:120
+msgid "The accessibility statement has not been reviewed for more than a year."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:122
+msgid "Review it now"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:133
+#: includes/class-tbe-as-admin.php:159
+#: includes/class-tbe-as-admin.php:184
+msgid "You are not allowed to edit the accessibility statement."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:248
+msgid "Statement"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:249
+msgid "Preview"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:250
+msgid "Pages"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:254
+msgid "Sections of the accessibility statement"
+msgstr ""
+
+#. translators: %d: number of problems.
+#: includes/class-tbe-as-admin.php:301
+#, php-format
+msgid "The statement has not been saved because there is %d problem:"
+msgid_plural "The statement has not been saved because there are %d problems:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tbe-as-admin.php:308
+msgid "The statement has been saved."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:308
+msgid "See the preview"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:316
+msgid "Fill in the data and the plugin writes the statement following the European model statement. Fields marked as required are needed for a complete statement."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:322
+msgid "Organisation and languages"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:323
+msgid "Name of the organisation"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:326
+msgid "Languages of the statement"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:331
+msgid "Locale codes separated by commas, for example es_ES, en_GB. After saving a new language, its fields appear in this form."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:335
+msgid "What the statement covers"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:335
+msgid "Write it so it fits in a sentence, for example “the website example.com”. If you leave it empty, the plugin uses the address of this website."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:339
+msgid "Legal framework"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:342
+msgid "Type of organisation"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:345
+msgid "Private company or organisation"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:346
+msgid "Public sector body"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:351
+msgid "Law the statement refers to"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:354
+msgid "None. It is a voluntary commitment"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:355
+msgid "Web Accessibility Directive, Directive (EU) 2016/2102, for public sector bodies"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:356
+msgid "European Accessibility Act, Directive (EU) 2019/882, for some products and services"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:361
+msgid "Country"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:364
+msgid "Spain. The statement names the Spanish law that transposes the directive"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:365
+msgid "Another country. The statement names the European directive"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:371
+#: includes/class-tbe-as-renderer.php:148
+msgid "Compliance status"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:374
+msgid "Standard"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:377
+msgid "WCAG 2.2, level AA"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:378
+msgid "WCAG 2.1, level AA"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:379
+msgid "EN 301 549 V3.2.1, which includes WCAG 2.1 level AA"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:384
+msgid "Status"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:387
+msgid "Under evaluation. No conformance level is declared yet"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:388
+msgid "Fully compliant"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:389
+msgid "Partially compliant"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:390
+msgid "Not compliant"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:396
+#: includes/class-tbe-as-renderer.php:191
+msgid "Content that is not accessible"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:397
+msgid "List each problem once. The statement groups them by reason. If the website is fully compliant, the list is not shown."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:406
+msgid "Add content that is not accessible"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:411
+msgid "Preparation of the statement"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:412
+msgid "Date of preparation"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:415
+msgid "Date of the last review"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:421
+msgid "Update it every time you review the statement. The plugin reminds you when it is more than a year old."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:426
+msgid "Method used to prepare it"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:429
+msgid "Self-assessment by the organisation"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:430
+msgid "Assessment by a third party"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:431
+msgid "Both"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:434
+msgid "Name of the third party"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:434
+msgid "Only if a third party has assessed the website."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:435
+msgid "How the evaluation is done"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:435
+msgid "Optional. Tools, manual checks, pages reviewed."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:439
+#: includes/class-tbe-as-renderer.php:237
+msgid "Feedback and contact details"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:440
+msgid "Give at least one of these three."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:441
+msgid "Email address"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:442
+msgid "Phone number"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:443
+msgid "Address of the contact form"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:446
+msgid "Maximum time to reply, in working days"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:454
+msgid "Leave it empty if you do not want to commit to a time."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:460
+#: includes/class-tbe-as-renderer.php:267
+msgid "Enforcement procedure"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:461
+msgid "Required for public sector bodies. For private organisations it is optional, and the section only appears if you fill something in."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:462
+msgid "How to start the procedure"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:462
+msgid "If you leave it empty, public sector bodies in Spain get a standard text that refers to Royal Decree 1112/2018."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:463
+msgid "Name of the enforcement body"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:464
+msgid "Web address of the enforcement body"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:468
+#: includes/class-tbe-as-admin.php:469
+#: includes/class-tbe-as-renderer.php:285
+msgid "Additional information"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:469
+msgid "Optional. For example, your commitment to accessibility or the plan to fix the problems."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:472
+msgid "Level of the headings"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:480
+msgid "The sections of the statement use this heading level, 2 by default, because the page title is the level 1 heading."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:485
+msgid "Save the statement"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:515
+msgid "Reason"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:518
+#: includes/class-tbe-as-renderer.php:170
+msgid "Lack of compliance with the requirements"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:519
+#: includes/class-tbe-as-renderer.php:171
+msgid "Disproportionate burden"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:520
+msgid "Outside the scope of the applicable legislation"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: includes/class-tbe-as-admin.php:530
+#, php-format
+msgid "Description (%s)"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:538
+msgid "WCAG success criterion"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:544
+msgid "Optional. For example 1.4.3."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:550
+msgid "Planned fix date"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:557
+msgid "Optional."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:563
+msgid "Move up"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:564
+msgid "Move down"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:565
+msgid "Remove"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:577
+msgid "This is how the statement looks with the saved data. On the website it takes the styles of your theme."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:595
+msgid "The pages have been saved."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:597
+msgid "The page has been created as a draft. Review it and publish it when it is ready."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:599
+msgid "The page could not be created."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:602
+msgid "Put the shortcode of each language in the page that shows the statement, or let the plugin create a draft page for you. Choose here which page is which, so the link shortcode knows where to point."
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:615
+msgid "No page"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:620
+msgid "Shortcode:"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:624
+msgid "Save the pages"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:627
+msgid "Create a page"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: includes/class-tbe-as-admin.php:634
+#, php-format
+msgid "Create a draft page in %s"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:638
+msgid "Link to the statement"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:639
+msgid "The statement has to be easy to find from every page. Put this shortcode in the footer and it links to the page of the current language:"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:770
+msgid "(required)"
+msgstr ""
+
+#: includes/class-tbe-as-admin.php:779
+msgid "Error:"
+msgstr ""
+
+#. translators: %s: host name of the website, such as example.com.
+#: includes/class-tbe-as-renderer.php:131
+#, php-format
+msgid "the website %s"
+msgstr ""
+
+#. translators: 1: organisation name, 2: what the statement covers, such as "the website example.com", 3: name of the law.
+#: includes/class-tbe-as-renderer.php:137
+#, php-format
+msgid "%1$s is committed to making %2$s accessible, in accordance with %3$s."
+msgstr ""
+
+#. translators: 1: organisation name, 2: what the statement covers, such as "the website example.com".
+#: includes/class-tbe-as-renderer.php:140
+#, php-format
+msgid "%1$s is committed to making %2$s accessible to everyone."
+msgstr ""
+
+#. translators: %s: what the statement covers, such as "the website example.com".
+#: includes/class-tbe-as-renderer.php:144
+#, php-format
+msgid "This accessibility statement applies to %s."
+msgstr ""
+
+#. translators: %s: name of the standard, such as "level AA of the Web Content Accessibility Guidelines (WCAG) 2.2".
+#: includes/class-tbe-as-renderer.php:152
+#, php-format
+msgid "This website is fully compliant with %s."
+msgstr ""
+
+#. translators: %s: name of the standard.
+#: includes/class-tbe-as-renderer.php:156
+#, php-format
+msgid "This website is partially compliant with %s, due to the exceptions and the lack of compliance described below."
+msgstr ""
+
+#. translators: %s: name of the standard.
+#: includes/class-tbe-as-renderer.php:160
+#, php-format
+msgid "This website is not compliant with %s. The exceptions and the lack of compliance are described below."
+msgstr ""
+
+#. translators: %s: name of the standard.
+#: includes/class-tbe-as-renderer.php:164
+#, php-format
+msgid "We are evaluating this website against %s, so we do not declare a conformance level yet."
+msgstr ""
+
+#. translators: %s: name of the standard.
+#: includes/class-tbe-as-renderer.php:164
+msgid "When the evaluation is complete we will publish the result, the list of content that is not yet accessible and the plan to fix it."
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:172
+msgid "Content outside the scope of the applicable legislation"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:193
+msgid "The content listed below is not accessible for the following reasons."
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:196
+msgid "We will publish this list when the evaluation is complete."
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:202
+msgid "Preparation of this statement"
+msgstr ""
+
+#. translators: %s: date.
+#: includes/class-tbe-as-renderer.php:206
+#, php-format
+msgid "We prepared this statement on %s."
+msgstr ""
+
+#. translators: %s: name of the company or person who did the assessment.
+#: includes/class-tbe-as-renderer.php:212
+#, php-format
+msgid "We based it on an assessment carried out by a third party, %s."
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:213
+msgid "We based it on an assessment carried out by a third party."
+msgstr ""
+
+#. translators: 1: organisation name, 2: name of the third party.
+#: includes/class-tbe-as-renderer.php:217
+#, php-format
+msgid "We based it on a self-assessment carried out by %1$s and an assessment carried out by a third party, %2$s."
+msgstr ""
+
+#. translators: %s: organisation name.
+#: includes/class-tbe-as-renderer.php:219
+#, php-format
+msgid "We based it on a self-assessment carried out by %s and an assessment carried out by a third party."
+msgstr ""
+
+#. translators: %s: organisation name.
+#: includes/class-tbe-as-renderer.php:222
+#, php-format
+msgid "We based it on a self-assessment carried out by %s."
+msgstr ""
+
+#. translators: %s: date.
+#: includes/class-tbe-as-renderer.php:232
+#, php-format
+msgid "We last reviewed it on %s."
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:234
+msgid "We review it at least once a year and whenever we make significant changes to the website."
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:238
+msgid "If you find an accessibility barrier, or you need any content in an accessible format, please tell us."
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:241
+msgid "Email:"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:245
+msgid "Phone:"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:248
+msgid "Contact form"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:253
+msgid "Please include the address of the page and a description of the problem."
+msgstr ""
+
+#. translators: %d: number of working days.
+#: includes/class-tbe-as-renderer.php:257
+#, php-format
+msgid "We will reply within %d working day."
+msgid_plural "We will reply within %d working days."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tbe-as-renderer.php:271
+msgid "If you are not satisfied with our reply to your communication or complaint, you can start the claim procedure set out in Royal Decree 1112/2018, of 7 September, on the accessibility of the websites and mobile applications of the public sector."
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:273
+msgid "If you are not satisfied with our reply, you can contact the enforcement body."
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:278
+msgid "Enforcement body:"
+msgstr ""
+
+#. translators: %s: number of a WCAG success criterion, such as 1.4.3.
+#: includes/class-tbe-as-renderer.php:318
+#, php-format
+msgid "WCAG success criterion %s."
+msgstr ""
+
+#. translators: %s: date.
+#: includes/class-tbe-as-renderer.php:322
+#, php-format
+msgid "We plan to fix it by %s."
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:350
+msgid "Royal Decree 1112/2018, of 7 September, on the accessibility of the websites and mobile applications of the public sector"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:351
+msgid "Directive (EU) 2016/2102 on the accessibility of the websites and mobile applications of public sector bodies"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:355
+msgid "Law 11/2023, of 8 May, which transposes Directive (EU) 2019/882 on the accessibility requirements for products and services"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:356
+msgid "Directive (EU) 2019/882 on the accessibility requirements for products and services (European Accessibility Act)"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:370
+msgid "level AA of the Web Content Accessibility Guidelines (WCAG) 2.1"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:372
+msgid "the harmonised standard EN 301 549 V3.2.1 (2021-03), which includes level AA of WCAG 2.1"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:374
+msgid "level AA of the Web Content Accessibility Guidelines (WCAG) 2.2"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:400
+msgctxt "month name"
+msgid "January"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:401
+msgctxt "month name"
+msgid "February"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:402
+msgctxt "month name"
+msgid "March"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:403
+msgctxt "month name"
+msgid "April"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:404
+msgctxt "month name"
+msgid "May"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:405
+msgctxt "month name"
+msgid "June"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:406
+msgctxt "month name"
+msgid "July"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:407
+msgctxt "month name"
+msgid "August"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:408
+msgctxt "month name"
+msgid "September"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:409
+msgctxt "month name"
+msgid "October"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:410
+msgctxt "month name"
+msgid "November"
+msgstr ""
+
+#: includes/class-tbe-as-renderer.php:411
+msgctxt "month name"
+msgid "December"
+msgstr ""
+
+#. translators: long date. 1: day of the month, 2: name of the month, 3: year.
+#: includes/class-tbe-as-renderer.php:414
+#, php-format
+msgid "%1$d %2$s %3$d"
+msgstr ""
+
+#. translators: %s: what the person typed.
+#: includes/class-tbe-as-store.php:181
+#, php-format
+msgid "“%s” is not a valid locale code. Use codes such as es_ES or en_GB."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:189
+msgid "Add at least one language."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:195
+msgid "Write the name of the organisation."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:212
+msgid "Use a valid date."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:218
+msgid "Write the date on which the statement was prepared."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:221
+msgid "The last review cannot be earlier than the date of preparation."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:226
+msgid "The email address is not valid."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:232
+msgid "The phone number can only have digits, spaces, brackets, dots, hyphens and a leading plus sign."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:239
+msgid "Use a web address that starts with https:// or http://."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:247
+msgid "Give at least one way to contact you: an email address, a phone number or a contact form."
+msgstr ""
+
+#. translators: %d: number of the item in the list.
+#: includes/class-tbe-as-store.php:290
+#, php-format
+msgid "Item %d: describe the content that is not accessible."
+msgstr ""
+
+#. translators: %d: number of the item in the list.
+#: includes/class-tbe-as-store.php:297
+#, php-format
+msgid "Item %d: write the success criterion as numbers, for example 1.4.3."
+msgstr ""
+
+#. translators: %d: number of the item in the list.
+#: includes/class-tbe-as-store.php:304
+#, php-format
+msgid "Item %d: use a valid date."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:326
+msgid "The website is declared partially compliant or not compliant, but no content that is not accessible has been listed."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:329
+msgid "Public sector statements must explain the enforcement procedure and give the contact details of the enforcement body."
+msgstr ""
+
+#: includes/class-tbe-as-store.php:332
+msgid "The statement has not been reviewed for more than a year. Check it and update the date of the last review."
+msgstr ""
