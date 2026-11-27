@@ -587,8 +587,8 @@ msgid ""
 "We are evaluating this website against %s, so we do not declare a "
 "conformance level yet."
 msgstr ""
-"Estamos evaluando este sitio web con respecto a %s, así que todavía no "
-"declaramos un nivel de conformidad."
+"Estamos evaluando si este sitio web cumple %s, así que todavía no declaramos"
+" un nivel de conformidad."
 
 #. translators: %s: name of the standard.
 #: includes/class-tbe-as-renderer.php:164
